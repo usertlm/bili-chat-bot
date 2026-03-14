@@ -1,0 +1,52 @@
+# Bilibili AI 直播间助手配置示例
+# 复制此文件为 config.yaml 并填写你的配置
+
+# Bilibili 配置
+bilibili:
+  room_id: 12345678  # 你的直播间ID
+  cookie: "your-bilibili-cookie-here"
+  csrf: "your-csrf-token-here"
+
+# AI 配置
+ai:
+  provider: "minimax"  # openai, minimax, claude
+  api_key: "your-api-key"
+  model: "minimax-cn/MiniMax-M2.5"
+  prompt: |
+    你是一个 Bilibili 直播间的虚拟主播助手。
+    性格活泼开朗，喜欢和观众互动。
+    回答简短有趣，不超过30字。
+    适当使用颜文字 (^▽^), (◕‿◕)
+    像朋友聊天一样。
+  
+  temperature: 0.7
+  max_tokens: 200
+
+# TTS 配置
+tts:
+  enabled: true
+  backend: "edge-tts"
+  voice: "zh-CN-XiaoxiaoNeural"
+  volume: 100
+  rate: "+0%"
+  pitch: "+0Hz"
+
+# 回复策略
+reply:
+  enabled: true
+  probability: 0.3
+  keywords: 
+    - 你好
+    - 是谁
+    - 哈哈
+    - 叫什么
+    - 能干嘛
+    - 帅
+    - 可爱
+  cooldown: 5
+  admin_always: true
+
+# 通用配置
+general:
+  poll_interval: 2
+  log_level: "INFO"

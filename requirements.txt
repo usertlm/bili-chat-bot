@@ -1,0 +1,21 @@
+# Bilibili AI Chat Bot - 依赖
+
+# 核心依赖
+requests>=2.28.0
+pyyaml>=6.0
+
+# AI 提供商
+openai>=1.0.0
+anthropic>=0.18.0
+
+# TTS
+edge-tts>=6.1.0
+pygame>=2.5.0
+
+# 可选依赖
+# piper TTS (本地开源)
+# coqui-tts
+
+# 日志
+python-dotenv>=1.0.0
+loguru>=0.7.0
